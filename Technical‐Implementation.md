@@ -24,22 +24,15 @@ The planned sections include:
 
 #  3. Proposed Development Technologies
 
-<html>
-<body>
-<!--StartFragment-->
-Technology / Tool | Purpose
--- | --
-Java | Android application programming
-XML | User interface layouts
-Android Studio | Android application development
-Figma | UI/UX design and prototyping
-GitHub | Source code management and project documentation
-3D Modeling Software | Creation of virtual buildings, classrooms and objects
-Video Editing Software | Editing and preparing multimedia content
+The following tools and technologies are planned for the development of the application.
 
-<!--EndFragment-->
-</body>
-</html>
+- **Java:** Used for Android application programming and implementing application functionality.
+- **XML:** Used for designing application layouts and user interface elements.
+- **Android Studio:** Used as the main development environment for building and testing the Android application.
+- **Figma:** Used for UI/UX design, prototyping and screen layouts.
+- **GitHub:** Used for source code management, project collaboration and documentation.
+- **3D Modeling Software:** Used to create virtual buildings, classrooms and interactive objects.
+- **Video Editing Software:** Used to edit and prepare photographs, videos and other multimedia content.
 
 # 4. Planned Implementation Tasks
 
