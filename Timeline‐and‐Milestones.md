@@ -7,7 +7,7 @@ The project follows four main development stages: Prototype, Alpha, Beta and Rel
 
 | Development Stage | Deadline |
 |---|---|
-| Prototype (High Fidelity) | Dec 11 – Dec 30 |
+| Prototype (High Fidelity) | Dec 11 – Dec 31 |
 | Alpha Version | Jan 1 – Jan 13 |
 | Beta | Jan 14 – Jan 31 |
 | Release | Feb 1 – Feb 14 |
@@ -17,7 +17,7 @@ The project follows four main development stages: Prototype, Alpha, Beta and Rel
 
 ### Prototype (High Fidelity)
 
-**Deadline:** Dec 11 – Dec 15
+**Deadline:** Dec 11 – Dec 31
 
 **Expected Deliverables:**
 
@@ -28,7 +28,7 @@ The project follows four main development stages: Prototype, Alpha, Beta and Rel
 
 ### Alpha Version
 
-**Deadline:** Dec 16 – Jan 5
+**Deadline:** Jan 1 – Jan 13
 
 **Expected Deliverables:**
 
@@ -40,7 +40,7 @@ The project follows four main development stages: Prototype, Alpha, Beta and Rel
 
 ### Beta
 
-**Deadline:** Jan 6 – Jan 31
+**Deadline:** Jan 14 – Jan 31
 
 **Expected Deliverables:**
 
