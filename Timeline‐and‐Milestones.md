@@ -7,17 +7,16 @@ The project follows four main development stages: Prototype, Alpha, Beta and Rel
 
 | Development Stage | Deadline |
 |---|---|
-| Prototype (High Fidelity) | Dec 11 – Dec 31 |
-| Alpha Version | Jan 1 – Jan 13 |
-| Beta | Jan 14 – Jan 31 |
-| Release | Feb 1 – Feb 14 |
-
+| Prototype (High Fidelity) | Dec 11 – Dec 30, 2026 |
+| Alpha Version | Jan 1 – Jan 13, 2027 |
+| Beta Version | Jan 14 – Jan 31, 2027 |
+| Release | Feb 1 – Feb 14, 2027 |
 
 ## 2. Development Deliverables
 
 ### Prototype (High Fidelity)
 
-**Deadline:** Dec 11 – Dec 31
+**Deadline:** Dec 11 – Dec 30, 2026
 
 **Expected Deliverables:**
 
@@ -25,44 +24,44 @@ The project follows four main development stages: Prototype, Alpha, Beta and Rel
 - Main application screen designs.
 - Navigation structure and user flow.
 - Initial design specifications.
+- Agreed visual style and UI guidelines.
 
 ### Alpha Version
 
-**Deadline:** Jan 1 – Jan 13
+**Deadline:** Jan 1 – Jan 13, 2027
 
 **Expected Deliverables:**
 
-- Initial Java application.
+- Initial Java application structure.
 - Main screen implementation.
 - Basic navigation and interactions.
 - Initial application content.
 - Early testing and bug identification.
 
-### Beta
+### Beta Version
 
-**Deadline:** Jan 14 – Jan 31
+**Deadline:** Jan 14 – Jan 31, 2027
 
 **Expected Deliverables:**
 
 - Improved application functionality.
 - Integrated photographs and videos.
-- Initial 3D and interactive features.
-- Additional content and information.
+- Initial 360-degree and interactive 3D features.
+- Additional school information and content.
 - Testing, debugging and performance improvements.
 
 ### Release
 
-**Deadline:** Feb 1 – Feb 14
+**Deadline:** Feb 1 – Feb 14, 2027
 
 **Expected Deliverables:**
 
 - Completed application features.
 - Final UI and content adjustments.
-- Resolved critical bugs.
+- Resolution of critical bugs.
 - Final application testing.
 - Release-ready APK.
 - Updated project documentation.
-
 
 ## 3. Progress Monitoring
 
