@@ -5,12 +5,12 @@ The project is organized into different teams according to their responsibilitie
 
 The following table presents the current team structure and assigned members.
 
-| No. | Team | Members | Main Responsibility |
-|:---:|---|---|---|
-| 1 | Programming and Workflow | Naung Naung Lin, Thu Htet Aung, Pyae Pyae Min San, Khant Zay Yan, Aung Kyal Sin Nyein, Kaung Hlyan Aung Hein | Java/Kotlin implementation, navigation, asset integration, performance, security and code understanding. |
-| 2 | General Design and UI | Lynn Thet Han, Shin Min Eain, Akar Moe Myint | UI design, Figma, colour schemes, layout, animations and asset preparation. |
-| 3 | Documentation and Communication | Naung Naung Lin, Pyae Pyae Min San | GitHub records, meeting minutes, progress reports, bug logs, communication with faculty and documentation.  |
-| 4 | QR / Testing | All Students | Testing, bug reporting, bug correction, usability checks and improvement suggestions. |
+| No. | Team | Members | Main Responsibilities |
+|---|---|---|---|
+| 1 | Programming and Workflow | Naung Naung Lin, Thu Htet Aung, Pyae Pyae Min San, Khant Zay Yan, Aung Kyal Sin Nyein, Kaung Hlyan Aung Hein | Develop the Android application using Java and XML, implement navigation and features, integrate assets, manage code structure, optimize performance, and fix technical issues. |
+| 2 | General Design and UI/UX | Lynn Thet Han, Shin Min Eain, Akar Moe Myint | Design the user interface, prepare Figma prototypes, maintain consistent colors and layouts, create animations, and prepare visual assets. |
+| 3 | Documentation and Communication | Naung Naung Lin, Pyae Pyae Min San | Maintain GitHub documentation, record meetings and progress, manage bug reports, organize project records, coordinate team communication, and communicate with faculty when necessary. |
+| 4 | QR / Testing | All students | Test application functions, navigation, user interface, and media content; identify and report bugs; retest fixes; and suggest improvements. |
 
 
 ### 2.1 Programming and Workflow Team
