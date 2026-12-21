@@ -7,9 +7,9 @@ The project follows four main development stages: Prototype, Alpha, Beta and Rel
 
 | Development Stage | Deadline |
 |---|---|
-| Prototype (High Fidelity) | Dec 11 – Dec 15 |
-| Alpha Version | Dec 16 – Jan 5 |
-| Beta | Jan 6 – Jan 31 |
+| Prototype (High Fidelity) | Dec 11 – Dec 30 |
+| Alpha Version | Jan 1 – Jan 13 |
+| Beta | Jan 14 – Jan 31 |
 | Release | Feb 1 – Feb 14 |
 
 
@@ -67,5 +67,13 @@ The project follows four main development stages: Prototype, Alpha, Beta and Rel
 ## 3. Progress Monitoring
 
 Each team should provide regular progress updates and complete its assigned tasks according to the agreed schedule.
+
+Progress should be monitored through:
+
+- Regular team discussions and updates.
+- Reviewing completed tasks and deliverables.
+- Identifying technical problems and delays.
+- Testing implemented features throughout development.
+- Updating project documentation when necessary.
 
 Any delays or technical problems should be communicated early so that the team can adjust its workflow when necessary.
