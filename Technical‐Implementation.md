@@ -52,3 +52,32 @@ The following tools and technologies are planned for the development of the appl
 
 * Test the application and improve its functionality and performance.
 
+# 5. Multimedia and Interactive Features
+
+### 5.1 Photography and Images
+
+Photographs are used to introduce the campus, classrooms, teachers and school facilities. Images should be optimized for mobile screens to reduce loading time and application size.
+
+### 5.2 360-Degree Campus Viewing
+
+The application plans to include 360-degree photographs of selected campus areas and classrooms.
+
+The images should use equirectangular projection with a 2:1 aspect ratio. A compatible 360-degree viewer is required to allow users to look around the environment.
+
+### 5.3 Video Integration
+
+Promotional and introduction videos can be displayed through an online video platform such as YouTube to reduce the amount of video data stored inside the application.
+
+Internet access is required for online video playback.
+
+### 5.4 Interactive 3D Environments
+
+The project plans to include interactive 3D learning environments to help users explore selected classrooms and learning spaces.
+
+3D models may use GLB or glTF formats. The team needs to select and test a compatible Android rendering solution before integration.
+
+## 6. Asset Integration and Performance
+
+Before integrating multimedia resources, the programming team should check file compatibility, loading performance and application size.
+
+The team should also test the application on Android devices to identify problems such as slow loading, missing assets, display errors and excessive memory usage.
