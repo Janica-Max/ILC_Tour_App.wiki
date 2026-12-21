@@ -10,7 +10,7 @@ The following table presents the current team structure and assigned members.
 | 1 | Programming and Workflow | Naung Naung Lin, Thu Htet Aung, Pyae Pyae Min San, Khant Zay Yan, Aung Kyal Sin Nyein, Kaung Hlyan Aung Hein | Java/Kotlin implementation, navigation, asset integration, performance, security and code understanding. |
 | 2 | General Design and UI | Lynn Thet Han, Shin Min Eain, Akar Moe Myint | UI design, Figma, colour schemes, layout, animations and asset preparation. |
 | 3 | Documentation and Communication | Naung Naung Lin, Pyae Pyae Min San | GitHub records, meeting minutes, progress reports, bug logs, communication with faculty and documentation.  |
-| 5 | QR / Testing | All Students | Testing, bug reporting, bug correction, usability checks and improvement suggestions. |
+| 4 | QR / Testing | All Students | Testing, bug reporting, bug correction, usability checks and improvement suggestions. |
 
 
 ### 2.1 Programming and Workflow Team
