@@ -13,7 +13,7 @@ The following table presents the current team structure and assigned members.
 | 2 | General Design and UI/UX | Lynn Thet Han, Shin Min Eain, Akar Moe Myint | Design the user interface, prepare Figma prototypes, maintain consistent colors and layouts, create animations, and prepare visual assets. |
 | 3 | Documentation | Naung Naung Lin, Pyae Pyae Min San | Project documentation, meeting records, progress reports and technical documentation. |
 | 4 | Communication | Naung Naung Lin, Pyae Pyae Min San | Team coordination, progress updates, communication with school representatives and information sharing. |
-| 4 | QR / Testing | All students | Test application functions, navigation, user interface, and media content; identify and report bugs; retest fixes; and suggest improvements. |
+| 5 | QR / Testing | All students | Test application functions, navigation, user interface, and media content; identify and report bugs; retest fixes; and suggest improvements. |
 
 ## 1.2 Individual Responsibilities
 
