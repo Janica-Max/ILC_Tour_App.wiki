@@ -1,5 +1,7 @@
 
-## 1. Team Organization
+## 1. Team Responsibilities
+
+## 1.1 Team Structure
 
 The project is organized into different teams according to their responsibilities and areas of work. Each team contributes to a specific part of the application and works together with other teams to achieve the project objectives.
 
@@ -12,6 +14,19 @@ The following table presents the current team structure and assigned members.
 | 3 | Documentation and Communication | Naung Naung Lin, Pyae Pyae Min San | Maintain GitHub documentation, record meetings and progress, manage bug reports, organize project records, coordinate team communication, and communicate with faculty when necessary. |
 | 4 | QR / Testing | All students | Test application functions, navigation, user interface, and media content; identify and report bugs; retest fixes; and suggest improvements. |
 
+## 1.2 Individual Responsibilities
+
+| No. | Member | Assigned Team | Individual Responsibilities |
+|---|---|---|---|
+| 1 | Naung Naung Lin | Programming and Workflow / Documentation and Communication | Participate in application development, maintain project documentation and GitHub Wiki, record progress, and coordinate project information. |
+| 2 | Thu Htet Aung | Programming and Workflow | Participate in Java development, application features, and code integration. |
+| 3 | Pyae Pyae Min San | Programming and Workflow / Documentation and Communication | Participate in application development and help maintain project documentation and records. |
+| 4 | Khant Zay Yan | Programming and Workflow | Participate in application development, navigation, and feature implementation. |
+| 5 | Aung Kyal Sin Nyein | Programming and Workflow | Participate in application development, testing, and code improvement. |
+| 6 | Kaung Hlyan Aung Hein | Programming and Workflow | Participate in application development, asset integration, and workflow improvements. |
+| 7 | Lynn Thet Han | General Design and UI/UX | Participate in interface design, layouts, and visual consistency. |
+| 8 | Shin Min Eain | General Design and UI/UX | Participate in UI design, visual assets, and user experience improvements. |
+| 9 | Akar Moe Myint | General Design and UI/UX | Participate in UI/UX design, interface improvements, and Figma development. |
 
 ### 2.1 Programming and Workflow Team
 
